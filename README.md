@@ -4,6 +4,8 @@ The public website and MIT-licensed skill pack for Macrothought. This editorial 
 
 ## Build and preview
 
+The build, check and test scripts (`scripts/`, `tests/`) are kept out of this public repo. The commands below run from a local copy that has them.
+
 Use Ruby 3.3, Bundler 2.5, and the dependencies pinned in `Gemfile.lock` (Jekyll 3.10.0). The build uses standard Jekyll layouts and Markdown; it requires no application server or private Consulate connection.
 
 ```sh

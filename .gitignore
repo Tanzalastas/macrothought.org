@@ -5,3 +5,16 @@ _site/
 .jekyll-metadata
 .sass-cache/
 vendor/bundle/
+
+# Keep code that isn't part of the published site out of this public repo
+# (build/check scripts, tests, Python caches, secrets). The site's own pages,
+# layouts, CSS and JS stay tracked because GitHub Pages builds from them.
+/scripts/
+/tests/
+**/*.pyc
+**/__pycache__/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
